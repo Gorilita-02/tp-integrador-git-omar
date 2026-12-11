@@ -1,0 +1,15 @@
+PROYECTO: GUIA BASICA DE ORGANIZACION DIGITAL
+
+Este archivo contiene informacion principal del proyecto.
+
+OBJETIVO:
+Organizar informacion y recursos digitales de manera sencilla.
+
+CONTENIDO:
+- Organizacion de archivos.
+- Clasificacion de documentos.
+- Copias de seguridad.
+- Buenas practicas digitales.
+
+ESTADO:
+Proyecto en desarrollo.

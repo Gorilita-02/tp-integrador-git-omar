@@ -1,0 +1,11 @@
+EJEMPLO DE RECURSO DIGITAL
+
+Nombre: Documento de ejemplo
+
+Categoria: Organizacion digital
+
+Descripcion:
+Este archivo representa un recurso de consulta que forma parte del proyecto.
+
+Uso:
+Guardar informacion util para futuras consultas.
