@@ -19,6 +19,9 @@ Crear un espacio donde se puedan organizar y consultar notas practicas sobre el 
 ## Comandos principales utilizados
 
 Se utilizaran comandos de Git para inicializar el repositorio, consultar su estado, registrar cambios, crear ramas, integrar modificaciones y sincronizar el proyecto con GitHub.
+## Actualizaciones
+
+El proyecto se desarrolla mediante cambios registrados con Git.
 
 ## Autor
 
